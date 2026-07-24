@@ -1,4 +1,4 @@
-# 📄 Document Delta & Grounded Chat
+# Document Delta & Grounded Chat
 
 An AI-powered application that compares engineering document revisions, detects meaningful changes, generates structured delta reports, and provides a grounded chat interface for querying document content.
 
