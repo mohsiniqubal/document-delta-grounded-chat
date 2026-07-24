@@ -1,56 +1,43 @@
-# Document Delta & Grounded Chat
+# 📄 Document Delta & Grounded Chat
 
-An end-to-end AI-powered system for comparing engineering document revisions, detecting meaningful document changes, generating structured delta reports, and answering user questions using grounded document context.
+An AI-powered application that compares engineering document revisions, detects meaningful changes, generates structured delta reports, and provides a grounded chat interface for querying document content.
 
----
-
-# Project Objective
-
-The objective of this project is to automate the comparison of engineering document revisions by converting documents into a canonical representation, detecting Added, Removed, and Modified content, generating structured reports, and enabling grounded question answering over processed documents.
+Developed as part of an **Applied AI Engineer Take-Home Assignment**.
 
 ---
 
-# Overview
-
-This project was developed as part of an Applied AI Engineer technical assignment.
-
-The application compares two engineering document revisions, extracts document content into a common canonical format, identifies differences between revisions, generates Markdown and JSON reports, and provides a grounded chat interface for querying document content.
-
-The architecture is modular, allowing additional document formats and LLM providers to be integrated with minimal changes.
-
----
-
-# Key Features
+# Features
 
 - Native PDF ingestion
 - Canonical document representation
-- Modular adapter architecture
-- Delta alignment engine
 - Delta detection engine
+- Added / Removed / Modified change detection
 - Markdown report generation
 - JSON report generation
-- Grounded chat interface
-- Swappable LLM interface
-- Structured logging
-- Execution tracing
-- Evaluation framework
+- Grounded Chat with citations
+- Semantic document retrieval
+- Swappable LLM provider (Gemini/OpenAI)
+- Streamlit Web Interface
+- Structured project architecture
 
 ---
 
 # Project Structure
 
-```text
+```
 document-delta-grounded-chat/
 │
+├── app.py
+├── requirements.txt
+├── README.md
+├── .env.example
+├── .gitignore
+│
 ├── data/
+│   ├── samples/
 │   ├── outputs/
 │   │   ├── delta_report.json
 │   │   └── delta_report.md
-│   │
-│   ├── samples/
-│   │   ├── Lift Gas compressor-P&ID.pdf
-│   │   └── Export Gas Compressor-P&ID (1).pdf
-│   │
 │   └── ground_truth.json
 │
 ├── logs/
@@ -58,31 +45,25 @@ document-delta-grounded-chat/
 │
 ├── src/
 │   ├── canonical/
-│   ├── chat/
-│   ├── delta/
-│   ├── eval/
 │   ├── ingest/
+│   ├── delta/
+│   ├── chat/
+│   ├── eval/
 │   ├── observability/
 │   └── utils/
 │
-├── tests/
-│
-├── main.py
-├── requirements.txt
-├── README.md
-├── .env.example
-└── .gitignore
+└── tests/
 ```
 
 ---
 
 # System Architecture
 
-```text
+```
 Engineering PDFs
         │
         ▼
-PDF Ingestion Adapter
+PDF Parser
         │
         ▼
 Canonical Document Model
@@ -91,44 +72,45 @@ Canonical Document Model
 Delta Alignment Engine
         │
         ▼
-Delta Detection Engine
+Delta Detection
         │
         ▼
-Markdown / JSON Reports
+Markdown / JSON Report
         │
         ▼
 Grounded Chat
         │
         ▼
-Logging • Tracing • Evaluation
+Gemini / OpenAI
 ```
 
 ---
 
 # Workflow
 
-1. Load engineering PDF revisions.
-2. Extract document content.
-3. Convert documents into a canonical representation.
-4. Group extracted text into meaningful elements.
-5. Align document elements.
-6. Detect Added, Removed and Modified content.
-7. Generate Markdown and JSON reports.
-8. Build a searchable document index.
-9. Answer user questions using grounded retrieval.
+1. Upload Revision A and Revision B PDFs.
+2. Parse document contents.
+3. Convert both documents into a canonical representation.
+4. Align document elements.
+5. Detect Added, Removed and Modified content.
+6. Generate Markdown and JSON reports.
+7. Index documents for semantic retrieval.
+8. Ask questions using the Grounded Chat interface.
 
 ---
 
 # Technologies Used
 
 - Python 3.11+
+- Streamlit
 - PyMuPDF
 - pytesseract
 - Pillow
+- Sentence Transformers
+- NumPy
+- Google Gemini API
+- OpenAI API (optional)
 - python-dotenv
-- OpenAI SDK (optional)
-- LangChain (future integration)
-- pytest
 
 ---
 
@@ -150,122 +132,115 @@ pip install -r requirements.txt
 
 ---
 
+# Environment Variables
+
+Create a `.env` file.
+
+For Gemini:
+
+```text
+LLM_PROVIDER=gemini
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+For OpenAI:
+
+```text
+LLM_PROVIDER=openai
+OPENAI_API_KEY=YOUR_API_KEY
+```
+
+Never commit your `.env` file.
+
+---
+
 # Running the Application
 
+Start the Streamlit application
+
 ```bash
-python main.py
+streamlit run app.py
 ```
 
-The application will:
-
-- Load engineering PDFs
-- Build canonical documents
-- Detect document differences
-- Generate reports
-- Launch the grounded chat interface
+The application will open in your browser.
 
 ---
 
-# Running Evaluation
+# Using the Application
 
-```bash
-python -m src.eval.run_eval
+1. Upload Revision A PDF.
+2. Upload Revision B PDF.
+3. Click **Compare Documents**.
+4. Review the generated Markdown and JSON reports.
+5. Ask questions using the Grounded Chat.
+
+Example Questions
+
 ```
+What changed in Revision B?
 
-The evaluation framework reports:
+Summarize all modifications.
 
-- Precision
-- Recall
-- F1 Score
+What components were added?
+
+What was removed?
+
+Compare Revision A and Revision B.
+
+Which pages contain changes?
+```
 
 ---
 
-# Sample Output
+# Generated Outputs
 
-Example console output:
+The application generates
 
-```text
-DELTA SUMMARY
-
-Total Changes : 243
-
-Added         : 112
-
-Removed       : 121
-
-Modified      : 10
 ```
-
-Generated files:
-
-```text
-data/outputs/delta_report.md
-
 data/outputs/delta_report.json
 
-logs/app.log
+data/outputs/delta_report.md
 ```
 
 ---
 
 # Grounded Chat
 
-Example queries:
+The Grounded Chat retrieves relevant document content before sending it to the LLM.
 
-```text
-compressor
+It answers questions using:
 
-anti surge
+- Revision A
+- Revision B
+- Delta Report
 
-instrument air
-
-nitrogen
-
-26-FV-9038
-
-control valve
-```
-
-The chat searches indexed document content and returns responses based on the retrieved context.
-
----
-
-# LLM Configuration
-
-The project uses a swappable `LLMClient` interface.
-
-If an `OPENAI_API_KEY` is provided in a local `.env` file, the application can use the OpenAI API.
-
-If no API key is configured, the application falls back to a context-based response, allowing the project to run without external credentials.
+Responses are grounded in retrieved content and include page references where available.
 
 ---
 
 # Evaluation
 
-The evaluation framework compares predicted document changes against a ground-truth dataset.
+The project includes an evaluation framework.
 
-Metrics supported:
+Run
+
+```bash
+python -m src.eval.run_eval
+```
+
+Metrics
 
 - Precision
 - Recall
 - F1 Score
 
-Meaningful benchmark values require a manually curated ground-truth dataset.
-
 ---
 
-# Logging & Observability
+# Logging
 
-The application records:
+Application logs are stored in
 
-- Application logs
-- Processing stages
-- Execution timings
-- Delta generation events
-
-Logs are stored in:
-
-```text
+```
 logs/app.log
 ```
 
@@ -273,67 +248,81 @@ logs/app.log
 
 # Design Decisions
 
+- Modular architecture for easier maintenance.
 - Canonical representation separates ingestion from downstream processing.
-- Adapter-based architecture simplifies support for additional document formats.
-- Delta detection is independent of document parsing.
-- The PDF parser groups nearby words into line-level elements to improve comparison quality.
-- Chat retrieves relevant document content before generating responses.
-- LLM integration is isolated behind a common interface.
+- Deterministic delta detection for document comparison.
+- Semantic retrieval improves grounded question answering.
+- Provider-agnostic LLM interface supports Gemini and OpenAI.
+- Streamlit enables rapid interactive deployment.
+
+---
+
+# Trade-offs
+
+To keep the project focused within the assignment scope:
+
+- Prioritized native PDF support.
+- Implemented OCR support for scanned PDFs where applicable.
+- Focused on text-based delta detection.
+- Used lightweight sentence embeddings for efficient retrieval.
+- Chose a modular architecture to simplify future extensions.
 
 ---
 
 # Current Limitations
 
-- Native PDF support is implemented.
-- Basic OCR support for scanned PDFs.
-- DWG ingestion is an extension point and is not fully implemented.
-- Delta detection relies primarily on text extraction and spatial heuristics.
-- Engineering drawings with fragmented annotations may still produce false positives.
-- The evaluation dataset is currently limited.
+- OCR accuracy depends on scan quality.
+- Very complex engineering drawings may generate false positives.
+- DWG support is an extension point.
+- Layout-heavy drawings can reduce retrieval quality.
+- Retrieval quality depends on extracted text.
 
 ---
 
 # Future Improvements
 
-- Enhanced OCR support
-- DWG parser integration
-- Layout-aware alignment
-- Semantic similarity matching
-- Vector database retrieval
-- Cloud-hosted and local LLM integration
-- Visual document comparison
-- Expanded evaluation datasets
-- Web-based user interface
+- Full DWG parser
+- Visual delta markup
+- Better OCR
+- Layout-aware retrieval
+- Vector database integration
+- Local LLM support
+- Multi-document comparison
+- Improved evaluation datasets
 
 ---
 
-# Requirements
+# Screenshots
 
-```text
-PyMuPDF
-pytesseract
-Pillow
-python-dotenv
-openai
-langchain
-pytest
+Add screenshots here after deployment.
+
+### Home Page
+
+```
+images/home.png
+```
+
+### Delta Report
+
+```
+images/delta_report.png
+```
+
+### Grounded Chat
+
+```
+images/chat.png
 ```
 
 ---
 
-# Environment Variables
+# 🌐 Live Demo
 
-Create a local `.env` file only if you intend to use the OpenAI API.
+Streamlit Deployment
 
-Example:
-
-```text
-OPENAI_API_KEY=your_api_key_here
 ```
-
-Do **not** commit the `.env` file.
-
-A sample configuration is provided in `.env.example`.
+https://your-app.streamlit.app
+```
 
 ---
 
@@ -345,6 +334,14 @@ Master of Computer Applications (MCA)
 
 Tezpur University
 
+GitHub
+
+https://github.com/mohsiniqubal
+
+LinkedIn
+
+https://www.linkedin.com/in/mohsin-iqubal-805145129/
+
 ---
 
 # License
@@ -355,5 +352,13 @@ This project was developed for educational and assessment purposes.
 
 # Acknowledgements
 
-This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
+Developed as part of the **Applied AI Engineer – Document Delta & Grounded Chat** technical assignment.
 
+The project demonstrates:
+
+- Format-agnostic document processing
+- Canonical document modeling
+- Structured delta detection
+- Grounded retrieval
+- Modular LLM integration
+- Evaluation-ready architecture
