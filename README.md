@@ -357,4 +357,3 @@ This project was developed for educational and assessment purposes.
 
 This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
 
-This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
