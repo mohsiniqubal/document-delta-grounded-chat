@@ -1,4 +1,4 @@
-# 📄 Document Delta & Grounded Chat
+# Document Delta & Grounded Chat
 
 An end-to-end AI-powered system for comparing engineering document revisions, detecting meaningful document changes, generating structured delta reports, and answering user questions using grounded document context.
 
@@ -22,18 +22,18 @@ The architecture is modular, allowing additional document formats and LLM provid
 
 # Key Features
 
-- ✅ Native PDF ingestion
-- ✅ Canonical document representation
-- ✅ Modular adapter architecture
-- ✅ Delta alignment engine
-- ✅ Delta detection engine
-- ✅ Markdown report generation
-- ✅ JSON report generation
-- ✅ Grounded chat interface
-- ✅ Swappable LLM interface
-- ✅ Structured logging
-- ✅ Execution tracing
-- ✅ Evaluation framework
+- Native PDF ingestion
+- Canonical document representation
+- Modular adapter architecture
+- Delta alignment engine
+- Delta detection engine
+- Markdown report generation
+- JSON report generation
+- Grounded chat interface
+- Swappable LLM interface
+- Structured logging
+- Execution tracing
+- Evaluation framework
 
 ---
 
@@ -354,5 +354,7 @@ This project was developed for educational and assessment purposes.
 ---
 
 # Acknowledgements
+
+This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
 
 This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
