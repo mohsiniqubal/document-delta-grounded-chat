@@ -321,7 +321,7 @@ images/chat.png
 Streamlit Deployment
 
 ```
-https://your-app.streamlit.app
+https://document-delta-grounded-chat-qzpwmzz2xx7pwatq2jy3do.streamlit.app/
 ```
 
 ---
