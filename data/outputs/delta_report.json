@@ -1,0 +1,2928 @@
+[
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM 26-PIT-9087 IN 3RD",
+        "bbox": [
+            25.920000076293945,
+            16.870471954345703,
+            87.51493072509766,
+            22.643192291259766
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "STAGE HP GAS EXPORT 10\"-VF-43-9007-AS20S-00 TO HP FLARE",
+        "bbox": [
+            26.279998779296875,
+            23.110462188720703,
+            1146.9112548828125,
+            32.363224029541016
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COMPRESSOR INLET HEADER 26-PY-9087B SP 108.5 43-900001-001",
+        "bbox": [
+            26.15999984741211,
+            29.230457305908203,
+            1158.5672607421875,
+            37.163211822509766
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "A 26-000001-001 BLOCKED OUTLET A",
+        "bbox": [
+            7.319999694824219,
+            36.79045486450195,
+            1182.9586181640625,
+            46.980133056640625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26 2H3 10\"-VF-43-9009-AS20S-00 TO HP FLARE",
+        "bbox": [
+            403.3199768066406,
+            42.31047439575195,
+            1146.9112548828125,
+            52.883182525634766
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM 27-PIT-0001B IN 3RD STAGE 27-PY-0001BB SP U FI FLOW SP= 225.4 bar (g) 43-900001-001",
+        "bbox": [
+            26.03999900817871,
+            47.3504524230957,
+            1158.5672607421875,
+            57.203189849853516
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "HP GAS EXPORT COMPRESSOR VENDOR C 9017 COMPENSATION 26 26 BLOCKED OUTLET",
+        "bbox": [
+            26.03999900817871,
+            53.4704475402832,
+            1076.048583984375,
+            64.1632080078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE HEADER OVERRIDE 27-PY-0001BA MEASUREMENT P PSV 300# 150# 150# 300# PSV 2H3",
+        "bbox": [
+            26.03999900817871,
+            59.61636734008789,
+            1046.1298828125,
+            71.88494873046875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "27-900001-001 . 9027A 9027B SP= 225.4 bar (g)",
+        "bbox": [
+            32.040000915527344,
+            66.67046356201172,
+            1074.1326904296875,
+            74.96319580078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM 27-PIT-0001B IN 3RD STAGE ASC/PIC3-GE 10\"BLAS60RX 43BL9008 10\"BLAS60RX 43BL9009",
+        "bbox": [
+            25.920026779174805,
+            75.55021667480469,
+            988.9494018554688,
+            86.2431640625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "HP GAS EXPORT COMPRESSOR NOTE 18 300# 300#",
+        "bbox": [
+            25.920026779174805,
+            81.67021179199219,
+            1039.390625,
+            88.1632080078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE HEADER OVERRIDE 1500# 3\"x10\" 10\"x3\" 1500#",
+        "bbox": [
+            25.920026779174805,
+            87.79020690917969,
+            1041.9632568359375,
+            98.48321533203125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "TO 3RD STAGE HP GAS EXPORT 26 26 26 4\"x1.5\" 4\"x1.5\"",
+        "bbox": [
+            26.399999618530273,
+            99.55046844482422,
+            1036.164306640625,
+            110.1231689453125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "U PI H: 125 U PDI U PI H: 209 2\"-VF-43-9008-AS20S-00",
+        "bbox": [
+            289.1999816894531,
+            105.07048797607422,
+            1083.483154296875,
+            167.96002197265625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COMPRESSOR ANTI-SURGE 26-FV-9038 C C C 9026 L: 125 26GT9133 43GT9051 43GT9052 26GT9135",
+        "bbox": [
+            26.15999984741211,
+            110.47045135498047,
+            1064.29443359375,
+            119.60321044921875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM 26-PIT-9087 IN 3RD STAGE HP GAS 26 26BL9032 FB/ILO FB / ILC 4\"BLFC61J 26BL9034",
+        "bbox": [
+            25.920000076293945,
+            128.47044372558594,
+            1043.8680419921875,
+            139.1632080078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "EXPORT COMPRESSOR INLET HEADER * * 26 HH : 214 26 HH : 150 U TI H: 145 4\"BLFC61J",
+        "bbox": [
+            25.920000076293945,
+            134.23045349121094,
+            886.1880493164062,
+            144.44317626953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26-PY-9087A MEASUREMENT 26 26 P PI P TI C",
+        "bbox": [
+            134.0399932861328,
+            139.39048767089844,
+            823.6214599609375,
+            147.6345977783203
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26-000001-001 PIT PDIT S 9023 S 9025 P 9024 26GT9132 26 26GT9134",
+        "bbox": [
+            32.39999771118164,
+            145.27049255371094,
+            1062.014404296875,
+            154.6431884765625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "9016 9017 D LL : 110 D 3/4\"GTFC01J S 3/4\"GTFC01J",
+        "bbox": [
+            296.1600036621094,
+            150.6704559326172,
+            1065.2720947265625,
+            159.68316650390625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "* NOTE 32 26 * 9003",
+        "bbox": [
+            433.91998291015625,
+            156.4749755859375,
+            956.6763305664062,
+            166.76318359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26 3/4\"CBFC21JX 1/2\"CBFC21JX 1/2\"CBFC21JX 26-CX-9021 PIT FB / ILC 26BL9033",
+        "bbox": [
+            197.51998901367188,
+            162.9104461669922,
+            1043.245361328125,
+            199.8800048828125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "S 26CB9121 26CB9122 26CB9123 NOTE 2,3,8,14 26 9026 26BL9031 MECHANICAL 4\"BLFC61J",
+        "bbox": [
+            207.1199951171875,
+            168.3104705810547,
+            1043.3880615234375,
+            194.84002685546875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "9002 34 26 N3201 PIT 26 26 * 4\"BLFC61J FB / ILO INTERLOCK",
+        "bbox": [
+            208.76925659179688,
+            173.9949951171875,
+            961.4052734375,
+            184.1632080078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "U TI 3\"-VA-26-9113-AC21-00 9023 TIT TIT FC11S AS20S",
+        "bbox": [
+            415.3199768066406,
+            179.1834716796875,
+            1065.0003662109375,
+            187.6431884765625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM 3RD STAGE HP NOTE C 9025 3/4\"CBFC21JX 9024 26GB9035",
+        "bbox": [
+            25.920000076293945,
+            184.75047302246094,
+            1040.6234130859375,
+            220.1600341796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "GAS EXPORT SUCTION P 9018 N3214 26-CK-921 26CB9130 3/4\"CBFC21IX 26CB9131 4\"-PV-26-9021-FC11S-38 2\"GBFC11J",
+        "bbox": [
+            26.15999984741211,
+            189.7904510498047,
+            1040.6461181640625,
+            223.1600341796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "SCRUBBER 8\"-PV-26-9007-FC11S-08",
+        "bbox": [
+            26.279998779296875,
+            196.99046325683594,
+            137.5354766845703,
+            205.283203125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "C 26-000001-001 26 * N3229 OMS MODULE CSO 4\"-PV-26-9020-FC11S-38 26BL9036 TO 3RD STAGE HP GAS C",
+        "bbox": [
+            7.440000057220459,
+            202.27049255371094,
+            1182.7069091796875,
+            212.60321044921875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "3/4\"CBFC21JX 5D 2D 3/4\"CBFC21JX 10D 5D TIT N3215 (BY MAN) 2\"-VA-26-9111-AS20S-00 NOTE 34 2\"-PV-26-9070-FC11S-38 2\"BLFC61J EXPORT COMPRESSOR",
+        "bbox": [
+            160.31045532226562,
+            208.15049743652344,
+            1169.25537109375,
+            243.67999267578125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26CB9119 26CB9120 26 HH : 135 * NOTE 31 1 1/2\" 1 1/2\" LC AFTER COOLER",
+        "bbox": [
+            155.75045776367188,
+            213.3104705810547,
+            1151.875732421875,
+            239.239990234375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "CSO CSO P PI 26 NOTE 13, 21 1 1/2\" 9018 3\"-VA-26-9112-AC21-00 3/4\"-VA-26-9114-AC21-00 2\"-VA-26-9110-AS20S-00 NOTE 20 NOTE 20 6\"-PV-26-9017-FC11S-38",
+        "bbox": [
+            151.07044982910156,
+            218.5904998779297,
+            1110.735595703125,
+            281.239990234375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 19 S NOTE 32 FE NOTE 3,8,14 26-000003-001",
+        "bbox": [
+            190.44000244140625,
+            223.99046325683594,
+            1158.5672607421875,
+            232.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26 D 9019 LL : 50 9017 CSO 26-CX-9222",
+        "bbox": [
+            186.239990234375,
+            230.35044860839844,
+            491.44635009765625,
+            240.80316162109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "PDIT 26 26CB9124",
+        "bbox": [
+            193.9199981689453,
+            237.9104461669922,
+            393.0177307128906,
+            244.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "9015 PIT NOTE 31 3/4\"CBFC21JX",
+        "bbox": [
+            193.55999755859375,
+            242.9504852294922,
+            397.8313903808594,
+            250.76318359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 31 9019 FD70X FC11S",
+        "bbox": [
+            163.9199981689453,
+            248.9504852294922,
+            366.189697265625,
+            258.44317626953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26 HH : 1.2 150# FC11S",
+        "bbox": [
+            178.3199920654297,
+            257.23046875,
+            572.709716796875,
+            265.043212890625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "P PDI H : 0.7 NOTE 3 1/2\"x2\" 4\"x8\" LUBE OIL 2500# DSS 3\"x6\" #2500",
+        "bbox": [
+            186.83999633789062,
+            263.3504638671875,
+            573.0618896484375,
+            280.280029296875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "D S 9015 26CB9272 FC11S RESERVOIR 3/4\"x2\" 150# DSS AC21S",
+        "bbox": [
+            186.59999084472656,
+            269.0163879394531,
+            717.6067504882812,
+            279.08319091796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "12mm-PV-26-9116-FD70X-00 1/2\"CBFC21JX #2500",
+        "bbox": [
+            263.0400085449219,
+            274.2705078125,
+            390.4218444824219,
+            281.84320068359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 1 12mm 4\" RS FILLING 3\" 3/4\" 3/4\" 2\" RS 3\"",
+        "bbox": [
+            190.55999755859375,
+            279.55047607421875,
+            550.0416259765625,
+            287.3631591796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "D YARD VENDOR N3469 N3601 N3205 N3228 N3232 N3466 N3606 N3602 O3207 PRIMARY LEAKAGE VENT LO TO LP FLARE D",
+        "bbox": [
+            6.960000038146973,
+            287.71051025390625,
+            1182.889404296875,
+            297.20318603515625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 28 NOTE 26 NOTE 26 PURGE GAS N3467 NOTE 23, 25 6\"-VF-43-9011-AC21S-00 43-900002-001",
+        "bbox": [
+            331.91998291015625,
+            293.3504638671875,
+            1158.5672607421875,
+            303.44317626953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "SEAL GAS SECONDARY CONNECTION 43BL9054",
+        "bbox": [
+            477.5999755859375,
+            299.5904541015625,
+            860.3654174804688,
+            309.80316162109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "BOOSTER LEAKAGE FOR LO RESERVOIR 6\"BLAC40R",
+        "bbox": [
+            477.3599853515625,
+            305.71051025390625,
+            861.7738647460938,
+            315.20318603515625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "VENT VENT",
+        "bbox": [
+            477.7200012207031,
+            311.83050537109375,
+            522.6306762695312,
+            317.60321044921875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 24",
+        "bbox": [
+            510.1199951171875,
+            317.83050537109375,
+            530.457275390625,
+            323.60321044921875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "INSTRUMENT AIR 1\"-AI-63-9000-AS20-00 26-KZ-902",
+        "bbox": [
+            25.920000076293945,
+            333.83270263671875,
+            601.9525756835938,
+            343.0691223144531
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "63-900002-002 (MOTOR PURGE SYSTEM ; EX-P TYPE MOTOR) N3202 SKID INCLUDING LO SYSTEM,",
+        "bbox": [
+            32.39999771118164,
+            341.23046875,
+            631.7025146484375,
+            350.96319580078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "1\"BLAS10R 63BL9020 P E SEAL GAS SYSTEM (HC GAS PRIMARY & N2",
+        "bbox": [
+            275.1600036621094,
+            347.9504699707031,
+            662.168701171875,
+            358.523193359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "INSTRUMENT AIR LO SECONDARY) AND LEAKAGE SYSTEM.",
+        "bbox": [
+            25.920000076293945,
+            355.990478515625,
+            650.7352294921875,
+            364.0431823730469
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "63-900002-002 1\"-AI-63-9001-AS20-00 N3608 NOTE 16",
+        "bbox": [
+            32.39999771118164,
+            362.5904846191406,
+            583.977294921875,
+            372.08319091796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "E 63BL9022 MCC UCP IS REMOTELY MOUNTED. E",
+        "bbox": [
+            7.079999923706055,
+            369.07049560546875,
+            1181.983154296875,
+            381.06011962890625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COOLING MEDIUM RETURN 40GT9078 3/4\"GTAC00R 40GT9305 1\"BLAS10R",
+        "bbox": [
+            26.15999984741211,
+            374.23046875,
+            301.1866760253906,
+            384.9231872558594
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FROM MOTOR COOLING 2\"GTAC10R LO NOTE 11",
+        "bbox": [
+            25.920000076293945,
+            379.3904724121094,
+            382.3772888183594,
+            388.523193359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40-900003-001 2\"-WC-40-9035-AC21-00 N3461",
+        "bbox": [
+            31.67999839782715,
+            385.0304870605469,
+            324.3161926269531,
+            394.4031982421875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COOLING MEDIUM CSO",
+        "bbox": [
+            26.15999984741211,
+            394.6304931640625,
+            195.54806518554688,
+            405.08319091796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40GT9306",
+        "bbox": [
+            224.51998901367188,
+            400.1504821777344,
+            248.53453063964844,
+            405.9231872558594
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "SUPPLY TO MOTOR 40GT9077 3/4\"GTAC00R 26-KA-902",
+        "bbox": [
+            26.279998779296875,
+            405.2326965332031,
+            485.7376708984375,
+            414.4691162109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COOLING 2\"-WC-40-9034-AC21-00 2\"GTAC10R N3460 VSD M 3RD STAGE HP GAS EXPORT COMPRESSOR",
+        "bbox": [
+            26.15999984741211,
+            411.55047607421875,
+            515.7242431640625,
+            421.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40-900003-001",
+        "bbox": [
+            32.39999771118164,
+            417.9104919433594,
+            68.12736511230469,
+            423.6831970214844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "CSO 40GT9304 26-KA-902-M01",
+        "bbox": [
+            185.75999450683594,
+            423.79046630859375,
+            390.946533203125,
+            432.9231872558594
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "3/4\"GTAC00R",
+        "bbox": [
+            220.79998779296875,
+            432.43048095703125,
+            253.05795288085938,
+            438.20318603515625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTE 17 64CH9001 64GT9002",
+        "bbox": [
+            25.559999465942383,
+            442.8704833984375,
+            244.0945281982422,
+            451.1631774902344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NITROGEN 1\"-GI-64-9000-AS20-00 1\"CHAS00R 1\"GTAS00R",
+        "bbox": [
+            25.920000076293945,
+            449.1104736328125,
+            245.67575073242188,
+            457.4031982421875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "F 64-900001-001 N3603 F",
+        "bbox": [
+            7.559999942779541,
+            456.0704650878906,
+            1182.2288818359375,
+            466.1401062011719
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "2\"-WC-40-9002-AC21-00 26CB9811 26CB9812 TO 3RD STAGE HP",
+        "bbox": [
+            156.0,
+            463.50225830078125,
+            1158.8421630859375,
+            488.0
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COOLING MEDIUM N3225 CSC 3/4\" CSC 3/4\" GAS EXPORT",
+        "bbox": [
+            26.15999984741211,
+            469.3233947753906,
+            1146.104248046875,
+            480.55999755859375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "RETURN FROM 40GB9005 2\"GBAC10R 40GB9006 40GT9303 2500# DSS FC11S COMPRESSOR",
+        "bbox": [
+            25.920000076293945,
+            476.4704895019531,
+            1149.625732421875,
+            487.1631774902344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "LUBE OIL COOLERS 3\"x2\" 2\"GBAC10R 3/4\"GTAC00R SUCTION",
+        "bbox": [
+            25.920000076293945,
+            481.75048828125,
+            1137.849365234375,
+            492.32318115234375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40-900003-001 3\"-WC-40-9003-AC21-00 N3213 26-9169 26-9115 26CB9271",
+        "bbox": [
+            31.67999839782715,
+            486.79046630859375,
+            889.69775390625,
+            497.003173828125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40GT9302 1/2\"-PL-26-9169-FC11S-00 2\"CBFC21JX 2\"-PL-26-9115-FC11S-00 SCRUBBER",
+        "bbox": [
+            272.0400085449219,
+            492.67047119140625,
+            1141.399658203125,
+            503.3631896972656
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "3/4\"GTAC00R 40GT9301 3/4\"GTAC00R N3468 SEAL GAS FILTER DRAIN 26-000001-001",
+        "bbox": [
+            217.0800018310547,
+            499.990478515625,
+            1158.5672607421875,
+            510.56317138671875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "2\"-WC-40-9001-AC21-00 2500# GS20S 1/2\"x2\"",
+        "bbox": [
+            155.63999938964844,
+            505.990478515625,
+            842.057861328125,
+            515.9631958007812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "N3224 DSS 43-9993 43-9015",
+        "bbox": [
+            308.03997802734375,
+            513.5504760742188,
+            855.366943359375,
+            523.4031982421875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COOLING MEDIUM 40BL9004 26BL9854 1/2\"-PL-43-9993-GS20S-00 1\"x2\" 2\"-VF-43-9015-GS20S-00 TO LP FLARE",
+        "bbox": [
+            26.15999984741211,
+            519.4304809570312,
+            1145.859375,
+            529.1631469726562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "SUPPLY TO LUBE 2\"BLAC00R 40GT9300 DRIP PAN N3465 SEAL GAS FILTER VENT 43-900002-001",
+        "bbox": [
+            26.279998779296875,
+            525.1904907226562,
+            1158.5672607421875,
+            535.6431884765625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "OIL COOLERS 3\"x2\" 2\"BLAC00R 40BL9003 3/4\"GTAC00R N3212 NOTE 9 1/2\"x1\" 43GT9984 1\"GTGS10J",
+        "bbox": [
+            26.15999984741211,
+            530.5905151367188,
+            867.1231689453125,
+            556.6400146484375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "40-900003-001 3\"-WC-40-9000-AC21-00 N3230 N3227 N3208 N3223 N3222 N3203 N3209 N3604",
+        "bbox": [
+            32.39999771118164,
+            536.5905151367188,
+            645.7962036132812,
+            546.8031616210938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "G N3207 EL + 47.4 M G",
+        "bbox": [
+            7.199999809265137,
+            543.0704956054688,
+            1183.2587890625,
+            551.2200927734375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "TAG NUMBER 26-KA-902 PROVISION FOR PROVISION FOR LUBE OIL LUBE OIL 2500# (TOP DECK)",
+        "bbox": [
+            25.799999237060547,
+            548.9505004882812,
+            729.4662475585938,
+            559.4031372070312
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "SERVICE 3RD STAGE HP GAS EXPORT COMPRESSOR OIL CONDITIONER OIL CONDITIONER RESERVOIR RESERVOIR DSS 57-9005",
+        "bbox": [
+            25.559999465942383,
+            555.5504760742188,
+            831.366943359375,
+            566.2432250976562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FC11S 26-9026 COMP. CASING DRAIN TO CLOSED DRAIN",
+        "bbox": [
+            614.8800048828125,
+            560.7105102539062,
+            1159.6329345703125,
+            571.2831420898438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DUTY kW 1835 NOTE 29 -RETURN -INLET DRAIN DRAIN 3/4\"-DC-26-9026-FC11S-00 3/4\"-DC-57-9005-FC11S-00 57-900001-002",
+        "bbox": [
+            25.31999969482422,
+            565.75048828125,
+            1158.5672607421875,
+            576.0831909179688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "3\"x2\" 3\"x2\" NOTE 5 NOTE 5 3\"x2\" 3\"x2\" 26GB9129 NOTE 9",
+        "bbox": [
+            327.9504699707031,
+            572.7105102539062,
+            837.8505249023438,
+            590.5999755859375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "FLOW RATE kg/h 62809 NOTE 30 26GT9128 3/4\"GBFC01J",
+        "bbox": [
+            25.31999969482422,
+            578.7105102539062,
+            815.64111328125,
+            589.0431518554688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION OP. PRESS. (MAX) Barg 199 / 108.5 3/4\"GTFC01J",
+        "bbox": [
+            25.31999969482422,
+            588.1904907226562,
+            758.912109375,
+            594.5631713867188
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION OP. TEMP. \u00b0C 77 - 109 / 50 3\"-DO-56-9000-AC21-00 TO HAZ. OPEN DRAIN",
+        "bbox": [
+            25.31999969482422,
+            595.0304565429688,
+            1167.045166015625,
+            604.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "56-900001-006",
+        "bbox": [
+            1122.8399658203125,
+            602.5904541015625,
+            1158.5672607421875,
+            608.3631591796875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION DESIGN PRESS. (MAX) Barg FV / 286 / FV / 286 NOTE 22",
+        "bbox": [
+            25.31999969482422,
+            607.6304931640625,
+            274.3031311035156,
+            613.4031982421875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION DESIGN TEMP. \u00b0C -46 / 160 / -46 / 160 NOTE 22 3\"-DO-56-9002-AC21-00 TO HAZ. OPEN DRAIN",
+        "bbox": [
+            25.31999969482422,
+            613.0304565429688,
+            1167.28515625,
+            623.003173828125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "56-900001-006",
+        "bbox": [
+            1122.8399658203125,
+            620.470458984375,
+            1158.5672607421875,
+            626.2431640625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "H MATERIAL LTCS (1.7218) H",
+        "bbox": [
+            7.079999923706055,
+            626.1104736328125,
+            1183.073974609375,
+            636.0601196289062
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "NOTES:",
+        "bbox": [
+            20.520000457763672,
+            672.7645874023438,
+            41.37099075317383,
+            679.6918334960938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "1. 26-PDI-9015 HH INITIATE PRESSURIZED COMPRESSOR STOP. 19. SUCTION STRAINER (COMMISSIONING PHASE ONLY) WITH STRAIGHT PIPE RUNS 34. PROVISION FOR FUTURE HOT GAS BYPASS LINE.",
+        "bbox": [
+            20.03999900817871,
+            680.3504638671875,
+            607.7442016601562,
+            687.5631713867188
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "2. LUBE OIL RESERVOIR VENT. OIL MIST SEPERATOR INSTALLED OFF-SKID. MIN. 5xD UPSTREAM AND 2xD DOWNSTREAM TO AVOID DAMAGE DUE TO 35. THIS P&ID CONTAINS DCN-KP-0839-1/0892-2/1260-1.",
+        "bbox": [
+            20.279998779296875,
+            686.7105102539062,
+            622.274658203125,
+            693.6831665039062
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "3. ATMOSPHERIC VENT. TURBULENCE. HIGH ALARM AT 40 % OF DESIGN DP AND COMPRESSOR",
+        "bbox": [
+            20.279998779296875,
+            693.5504760742188,
+            443.64581298828125,
+            699.8031616210938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "4. HIGH POINT VENT AND LOW POINT DRAIN TO BE FINALIZED BY PIPING AS PER PIPING HIGH-HIGH TRIP AT 50 % OF DESIGN DP RECOMMENDED BY COMPRESSOR",
+        "bbox": [
+            20.399999618530273,
+            699.6704711914062,
+            452.1251525878906,
+            705.9231567382812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "LAYOUT. VENDOR. HOLDS:",
+        "bbox": [
+            49.439998626708984,
+            705.1904907226562,
+            497.5894470214844,
+            712.0431518554688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "I 5. OIL CHANGE BY USING TEMPORARY ARRANGEMENT WITH HOSES. 20. INSULATION THICKNESS TO BE TAKEN INTO CONSIDERATION ON TW SELECTION. 1-19. DELETED. I",
+        "bbox": [
+            8.639999389648438,
+            712.0304565429688,
+            1181.63623046875,
+            721.1400756835938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "6-7, 12. DELETED. 21. DIFFERENTIAL PRESSURE BASED ORIFICE TYPE VOLUME FLOW METER.",
+        "bbox": [
+            20.279998779296875,
+            718.1504516601562,
+            441.37640380859375,
+            724.4031982421875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "9. MANUAL DRAIN PRIOR TO START-UP. PUSH BUTTON WITH PERMISSIVE TO START COMPRESSOR 225 BAR G / 150\u00b0C.",
+        "bbox": [
+            20.279998779296875,
+            730.8704833984375,
+            356.5262145996094,
+            736.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "(0D204-CIT-P-XB-ER252A-000002-002). VSD NOT IN COMPRESSOR VENDOR SCOPE. 27. FOR COMPRESSOR, GEAR AND MOTOR VIBRATION AND TEMPERATURE",
+        "bbox": [
+            49.439998626708984,
+            762.0704956054688,
+            444.5859375,
+            767.9631958007812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "13. UPSTREAM STRAIGHT PIPE RUN MIN. 10xD, DOWNSTREAM MIN 5xD. MONITORING AND TRIP FUNCTION FUNCTION, REFER VENDOR DRAWING NOS.",
+        "bbox": [
+            20.03999900817871,
+            768.1904907226562,
+            463.1048278808594,
+            774.0831909179688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "14. VENT ROUTED TO SAFE LOCATION. 0D204-CIT-P-XB-ER252A-000002-002 AND 0D204-CIT-P-XB-ER252A-000002-003.",
+        "bbox": [
+            20.03999900817871,
+            774.3104858398438,
+            465.71575927734375,
+            780.3231811523438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "16. PRIMARY SEAL GAS IS TAKEN DOWNSTREAM LAST COMPRESSING STAGE (4TH 28. COMPRESSOR SUCTION PRESSURE TO PDIT FOR PRIMARY SEAL GAS.",
+        "bbox": [
+            20.03999900817871,
+            780.5504760742188,
+            437.2059326171875,
+            786.6831665039062
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "STAGE). SKID INTERNAL DESIGN. 29. POWER AT COMPRESSOR COUPLING FOR MAX CAMBO CASE.",
+        "bbox": [
+            49.68000030517578,
+            786.6704711914062,
+            420.784912109375,
+            793.1631469726562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "J 17. SECONDARY SEAL GAS AND SEPARATION GAS. 30. MAX CAMBO -CASE. CORRESPONDING VOL. FLOW 66 MMSCFD / 1.87 MSm3/d. J",
+        "bbox": [
+            8.639999389648438,
+            792.0493774414062,
+            1182.1776123046875,
+            800.2200927734375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "18. ANTI-SURGE CONTROL (ASC) AND PRESSURE CONTROL (PIC3-GE) BY UCP. 31. SAFETY CRITICAL HEAT TRACING - HYDRATE MITIGATION (25\u00b0C).",
+        "bbox": [
+            20.03999900817871,
+            799.510498046875,
+            427.437255859375,
+            805.523193359375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "COMPRESSOR SUCTION PRESSURE IS CONTROLLED BY USING VSD; DISCHARGE 32. LL SET POINT IS OVERRIDEN AT START-UP.",
+        "bbox": [
+            49.55999755859375,
+            805.8704833984375,
+            376.40167236328125,
+            811.8831787109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "PRESSURE AS OVERRIDE CONTROL. * VENDOR SCOPE OF SUPPLY.",
+        "bbox": [
+            49.439998626708984,
+            812.23046875,
+            569.17529296875,
+            821.6031494140625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "26-000006-001 300# 3\"x10\" FB / ILO FB/ILO 10\"x3\"",
+        "new_text": "27-900001-001 . FB / ILO FB / ILO",
+        "bbox": [
+            36.84000015258789,
+            95.6201171875,
+            1004.2406005859375,
+            103.6333236694336
+        ],
+        "confidence": 0.751
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "B P P P 1\"GTGC11J 3/4\"GTAS00R 3/4\"GTAS00R 1\"GTGC11J B",
+        "new_text": "B 26-000001-001 . P 9016 L: 75 P 9017 P 3/4\"GTFC01J 3/4\"GTAS00R 3/4\"GTAS00R 3/4\"GTFC01J B",
+        "bbox": [
+            11.880000114440918,
+            117.96013641357422,
+            1179.8857421875,
+            128.4462890625
+        ],
+        "confidence": 0.76
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "MATERIAL LTCS (1.7218) 3\"-DO-56-9011-AC21-00 HAZ. OPEN DRAIN",
+        "new_text": "QUANTITY 1x100% 3\"-DO-56-9004-AC21-00 TO HAZ. OPEN DRAIN",
+        "bbox": [
+            26.760000228881836,
+            610.6600952148438,
+            1146.6988525390625,
+            620.2332763671875
+        ],
+        "confidence": 0.776
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "TYPE VARIABLE SPEED MOTOR DRIVEN 3\"-DO-56-9013-AC21-00",
+        "new_text": "TYPE VARIABLE SPEED MOTOR DRIVEN CENTRIFUGAL 56-900001-006",
+        "bbox": [
+            27.239999771118164,
+            632.6200561523438,
+            1084.181640625,
+            639.4332885742188
+        ],
+        "confidence": 0.78
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "VESSEL TRIM TT-26-9712-AS20-00 HAZ. OPEN DRAIN",
+        "new_text": "VESSEL TRIM TT-26-9711-AS20-00 3\"-DO-56-9051-AC21-00 TO HAZ. OPEN DRAIN",
+        "bbox": [
+            27.119998931884766,
+            646.9000854492188,
+            1146.6988525390625,
+            657.1932983398438
+        ],
+        "confidence": 0.825
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "VENDOR MAN ENERGY SOLUTIONS 3\"-DO-56-9053-AC21-00 56-900001-006",
+        "new_text": "VENDOR MAN ENERGY SOLUTIONS 56-900001-006",
+        "bbox": [
+            27.119998931884766,
+            655.7800903320312,
+            1146.562744140625,
+            665.5933227539062
+        ],
+        "confidence": 0.844
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "8. FLAME ARRESTER INCLUDES FLAME FILTER AND LOCATED AT END OF PIPE. 21. DIFFERENTIAL PRESSURE BASED ORIFICE TYPE VOLUME FLOW METER.",
+        "new_text": "8. FLAME ARRESTER INCLUDES FLAME FILTER AND LOCATED AT END OF PIPE. 22. DESIGN PRESSURE / TEMPERATURE IN EXTERNAL SYSTEM DOWNSTREAM",
+        "bbox": [
+            23.760000228881836,
+            728.3120727539062,
+            422.7988586425781,
+            736.5133056640625
+        ],
+        "confidence": 0.776
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "START-UP SEQUENCE. 23. FROM SEAL GAS SYSTEM RUPTURE DISCS.",
+        "new_text": "COMPRESSOR. 23. FROM SEAL GAS SYSTEM RUPTURE DISCS.",
+        "bbox": [
+            34.68000030517578,
+            738.8720703125,
+            359.4542541503906,
+            748.7532958984375
+        ],
+        "confidence": 0.834
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "11. COMPRESSOR MOTOR EQUIPPED WITH VARIABLE SPEED DRIVE (VSD). FOR VSD 26. BOTTOM ENTRY FOR SUCTION AND DISCHARGE NOZZLES.",
+        "new_text": "11. COMPRESSOR MOTOR EQUIPPED WITH VARIABLE SPEED DRIVE (VSD). FOR VSD 25. MAX BACK-PRESSURE 1.5 BARG.",
+        "bbox": [
+            23.399999618530273,
+            754.7120971679688,
+            395.47186279296875,
+            761.2332763671875
+        ],
+        "confidence": 0.797
+    },
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "MONITORING AND TRIP FUNCTION, REFER VENDOR DRAWING NO. 27. COMPRESSOR SUCTION PRESSURE TO PDIT FOR PRIMARY SEAL GAS.",
+        "new_text": "MONITORING AND TRIP FUNCTION, REFER VENDOR DRAWING NO. 26. BOTTOM ENTRY FOR SUCTION AND DISCHARGE NOZZLES.",
+        "bbox": [
+            34.31999969482422,
+            759.9920654296875,
+            419.4464111328125,
+            767.353271484375
+        ],
+        "confidence": 0.772
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "10\"-VF-43-9025-AS20S-00 TO HP FLARE",
+        "bbox": [
+            996.239990234375,
+            24.820064544677734,
+            1135.06494140625,
+            35.233299255371094
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FROM 26-PIT-9077 IN 3RD 43-900001-001",
+        "bbox": [
+            30.479999542236328,
+            33.820064544677734,
+            1146.562744140625,
+            41.473350524902344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "A STAGE HP GAS LIFT VENDOR TO HP FLARE A",
+        "bbox": [
+            11.880000114440918,
+            41.82118606567383,
+            1180.16650390625,
+            51.673301696777344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COMPRESSOR DISCHARGE 26-PY-9077B SP 229 BLOCKED OUTLET 10\"-VF-43-9027-AS20S-00",
+        "bbox": [
+            30.599998474121094,
+            47.860103607177734,
+            1056.65673828125,
+            57.553306579589844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26-000006-001 2G3 43-900001-001",
+        "bbox": [
+            36.84000015258789,
+            53.500057220458984,
+            1146.562744140625,
+            62.833335876464844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SP = 257 bar (g) 300# 150# 150# 300# 26 BLOCKED OUTLET",
+        "bbox": [
+            840.0,
+            58.660091400146484,
+            1079.1248779296875,
+            74.48004150390625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "ASC/PIC3-GL 26 PSV SP = 257 2G3 bar (g)",
+        "bbox": [
+            337.91998291015625,
+            64.18011474609375,
+            1074.28564453125,
+            74.59334564208984
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTE 18 PSV 9066B",
+        "bbox": [
+            304.91998291015625,
+            70.54010009765625,
+            1033.185791015625,
+            80.35335540771484
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FROM 26-PIT-9077 IN 3RD 9066A 43BL9019 43BL9020",
+        "bbox": [
+            30.479999542236328,
+            76.42010498046875,
+            980.8074340820312,
+            86.1133041381836
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "STAGE HP GAS LIFT 10\"BLAS60RX 10\"BLAS60RX 300#",
+        "bbox": [
+            30.719999313354492,
+            82.54010009765625,
+            1038.895263671875,
+            90.67330169677734
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COMPRESSOR DISCHARGE 26-PY-9077A MEASUREMENT 2500#",
+        "bbox": [
+            30.599998474121094,
+            88.66009521484375,
+            1041.802001953125,
+            99.07332611083984
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26 26 26 2500# 4\"x2\" 4\"x2\"",
+        "bbox": [
+            277.91998291015625,
+            101.9801025390625,
+            1030.1339111328125,
+            115.52001953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "TO 3RD STAGE HP GAS LIFT U PI H:130 U PDI U FI FLOW 2\"-VF-43-9026-AS20S-00",
+        "bbox": [
+            33.71999740600586,
+            107.50006103515625,
+            1080.71337890625,
+            170.0
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COMPRESSOR ANTI-SURGE C 9055 L:75 C 9056 C 9056 COMPENSATION 26GT9174 43GT9074 43GT9075 26GT9176",
+        "bbox": [
+            33.599998474121094,
+            112.78009033203125,
+            1062.0902099609375,
+            123.19332122802734
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "VALVE, 26-FV-9076",
+        "bbox": [
+            33.71999740600586,
+            123.580078125,
+            78.30741119384766,
+            129.3133087158203
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26-000006-001 26 26 26BL9073 4\"BLGC61J 26BL9075 FB/ILC",
+        "bbox": [
+            36.119998931884766,
+            129.7000732421875,
+            1031.5885009765625,
+            140.11329650878906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "PIT PDIT 4\"BLGC61J FB/ILO",
+        "bbox": [
+            295.0799865722656,
+            135.340087890625,
+            905.0081787109375,
+            145.03334045410156
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "9055 * 9056 * 26 HH: 245 26 HH : 160 26 26",
+        "bbox": [
+            292.91998291015625,
+            141.2200927734375,
+            801.8934936523438,
+            151.15333557128906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "1/2\"CBFC21JX HIGH POINT P PI P TI U PI H:235 U TI H: 145 26 26GT9175",
+        "bbox": [
+            329.9000549316406,
+            146.7401123046875,
+            1061.1302490234375,
+            184.52001953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FROM 3RD STAGE 3/4\"CBFC21JX 26CB9165 26CB9166 1/2\"CBFC21JX * S 9062 S 9064 C 9065 L:125 C 9063 26GT9173 S 1\"GTGC11J",
+        "bbox": [
+            30.479999542236328,
+            151.83425903320312,
+            1062.1312255859375,
+            186.9200439453125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "HP GAS LIFT 26 S 26CB9164 26-CX-9011 D LL: 120 D P P 1\"GTGC11J",
+        "bbox": [
+            30.479999542236328,
+            157.0801239013672,
+            860.2916259765625,
+            182.60003662109375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COMPRESSOR 26 NOTE 2,3,8,14 NOTE 31 9010 26BL9074",
+        "bbox": [
+            30.599998474121094,
+            162.94000244140625,
+            1006.007080078125,
+            173.5933380126953
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "9009 U TI N4201 3\"-VA-26-9122-AC21-00 MECHANICAL 4\"BLGC61J FB/ILC",
+        "bbox": [
+            161.11141967773438,
+            167.9801025390625,
+            1032.4285888671875,
+            178.15333557128906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SUCTION C 26 26 26 26 * 26BL9072 FB/ILO INTERLOCK",
+        "bbox": [
+            30.719999313354492,
+            173.38006591796875,
+            956.8119506835938,
+            183.91334533691406
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SCRUBBER 8\"-PV-26-9035-FC11S-08 NOTE 35 P 9057 N4214 26-CK-911 PIT TIT PIT * TIT 4\"BLGC61J GC11S AS20S",
+        "bbox": [
+            30.719999313354492,
+            179.50006103515625,
+            1066.175537109375,
+            191.61329650878906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26-000004-001 OMS MODULE 9062 9064 9065 9063 26GB9076",
+        "bbox": [
+            36.84000015258789,
+            186.340087890625,
+            1039.1368408203125,
+            195.0733184814453
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3/4\"CBFC21JX 5D 2D 3/4\"CBFC21JX 10D 5D N4229 (BY 4\"-PV-26-9048-GC11S-38 2\"GBGC11J LC",
+        "bbox": [
+            163.9400634765625,
+            192.10009765625,
+            1049.82373046875,
+            227.48004150390625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26CB9162 26CB9163 26 * NOTE 13,21 N4215 MAN) 2\"-VA-26-9120-AS20S-00",
+        "bbox": [
+            159.38006591796875,
+            197.38006591796875,
+            572.2783203125,
+            222.67999267578125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "C CSO NOTE 19 CSO FE CSO 26 * 2\"-VA-26-9119-AS20S-00 26BL9077 TO 3RD STAGE HP C",
+        "bbox": [
+            12.0,
+            203.860107421875,
+            1179.9173583984375,
+            215.239990234375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "9056 26CB9167 TIT 3\"-VA-26-9121-AC21-00 3/4\"-VA-26-9123-AC21-00 NOTE 3, 8,14 CSO 4\"-PV-26-9047-GC11S-38 2\"BLGC61J GAS LIFT",
+        "bbox": [
+            342.239990234375,
+            209.2889862060547,
+            1124.98095703125,
+            270.67999267578125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26 26 HH :140 26 1/2\"CBFC21JX 9057 26-CX-9122 26CB9171 26CB9172 2\"-PV-26-9068-GC11S-38 COMPRESSOR",
+        "bbox": [
+            189.59999084472656,
+            215.6201171875,
+            1137.639892578125,
+            225.91334533691406
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "P PI PIT 1 1/2\" 3/4\"CBGC01D 3/4\"CBGC01D AFTER COOLER",
+        "bbox": [
+            279.0,
+            221.02008056640625,
+            1139.9954833984375,
+            231.5532989501953
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "PDIT S 9058 NOTE 31 9058 NOTE 30 NOTE 35 2\" NOTE 20 6\"-PV-26-9044-GC11S-38",
+        "bbox": [
+            197.27999877929688,
+            226.06005859375,
+            1024.5648193359375,
+            236.5933380126953
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "9054 D LL :50 FD70X FC11S NOTE 30 NOTE 20 2\" 26-000006-001",
+        "bbox": [
+            196.8000030517578,
+            231.4600830078125,
+            1146.562744140625,
+            240.4333038330078
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTE 30",
+        "bbox": [
+            158.63999938964844,
+            238.78009033203125,
+            178.8382110595703,
+            244.51332092285156
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26 HH : 0.6 12mm-PV-26-9118-FD70X-00 1/2\"x2\" 150# GC11S",
+        "bbox": [
+            181.8000030517578,
+            244.66009521484375,
+            563.6386108398438,
+            254.35328674316406
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "P PDI H : 0.3 26CB9274 FC11S 2500# #2500 #150 DSS AC21S",
+        "bbox": [
+            190.1999969482422,
+            250.18011474609375,
+            771.1244506835938,
+            260.2333068847656
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "D S 9054 12mm 1/2\"CBFC21JX #2500 DSS 4\"x6\"",
+        "bbox": [
+            189.95999145507812,
+            255.7201385498047,
+            538.3132934570312,
+            275.0
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "4\"x8\" RS 3/4\"x2\" RS",
+        "bbox": [
+            395.7800598144531,
+            262.1058654785156,
+            550.5532836914062,
+            275.0
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTE 1 NOTE 27 8\" 2\" 3\" 3/4\" 3/4\" 2\" PRIMARY LEAKAGE VENT LO TO LP FLARE",
+        "bbox": [
+            194.1599884033203,
+            267.580078125,
+            1133.9012451171875,
+            276.5533142089844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "YARD VENDOR N4205 N4228 N4232 N4466 N4606 N4602 NOTE 23,25 6\"-VF-43-9029-AC21S-00 43-900002-001",
+        "bbox": [
+            291.8399963378906,
+            273.580078125,
+            1146.562744140625,
+            284.1133117675781
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "N4469 N4601 O4207 N4467 43BL9070 26 TUBE RUPTURE",
+        "bbox": [
+            334.79998779296875,
+            278.860107421875,
+            1063.8671875,
+            289.1533508300781
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "LUBE OIL SEAL GAS SECONDARY NOTE 26 PURGE GAS 6\"BLAC40R U PI H:2 26 SET PRESSURE=10 barg 43",
+        "bbox": [
+            412.3199768066406,
+            284.26007080078125,
+            1100.6934814453125,
+            294.5533142089844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "D NOTE 26 RESERVOIR BOOSTER LEAKAGE CONNECTION C PIT TP D",
+        "bbox": [
+            11.639999389648438,
+            289.2611999511719,
+            1180.2154541015625,
+            298.5133361816406
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FILLING VENT VENT FOR LO RESERVOIR P 9215 9215 26 26 959",
+        "bbox": [
+            412.3199768066406,
+            294.340087890625,
+            1101.8001708984375,
+            304.6333312988281
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTE 24 PSE U PSI",
+        "bbox": [
+            505.44000244140625,
+            299.7401123046875,
+            1073.720458984375,
+            310.0333557128906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "P 26-KZ-901 26CB9326 9216 C P 9216 R510 M520",
+        "bbox": [
+            328.1999816894531,
+            305.400146484375,
+            1110.3470458984375,
+            318.5733337402344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "INSTRUMENT AIR 1\"-AI-63-9006-AS20-00 E TUBE RUPTURE * WP-037 WP-203",
+        "bbox": [
+            30.479999542236328,
+            310.78009033203125,
+            1115.1558837890625,
+            321.3133239746094
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "63-900002-002 (MOTOR PURGE SYSTEM; EX-P TYPE MOTOR ) N4202 SKID INCLUDING LO SYSTEM, SET PRESSURE=10 bar g 3/4\"CBFC01D FB / LO TO LP FLARE",
+        "bbox": [
+            36.84000015258789,
+            317.7401123046875,
+            1133.9012451171875,
+            328.1533508300781
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "63BL9021 LO MCC SEAL GAS SYSTEM (HC PRIMARY & N2 GAS 26 26 43-900002-001",
+        "bbox": [
+            281.4000244140625,
+            323.14007568359375,
+            1146.562744140625,
+            333.79327392578125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "INSTRUMENT AIR 1\"BLAS10R SECONDARY) AND LEAKAGE SYSTEM. 26 26 U PSI PSE *",
+        "bbox": [
+            30.479999542236328,
+            329.14007568359375,
+            952.775146484375,
+            339.4333190917969
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "1\"-AI-63-9007-AS20-00 N4608 NOTE 11 U PDI U FI FLOW C 26GT9347 26BL9363 4\"-VF-43-9033-AC11S-00",
+        "bbox": [
+            100.55999755859375,
+            334.5400695800781,
+            1166.6142578125,
+            344.9533386230469
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "63-900002-002 NOTE 16 C 9757 C 9757 COMPENSATION P 9758 9758 3/4\"GTFC01J 4\"BLEC61J",
+        "bbox": [
+            36.84000015258789,
+            339.580078125,
+            1087.1883544921875,
+            348.67333984375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COOLING MEDIUM RETURN 40GT9079 40GT9312 LO UCP IS REMOTELY MOUNTED. P P 2\"-WC-40-9039-EC11S-00 EC11S AC11S",
+        "bbox": [
+            30.599998474121094,
+            345.0001220703125,
+            1114.140380859375,
+            406.4000244140625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FROM MOTOR COOLING 2\"-WC-40-9037-AC21-00 2\"GTAC10R 3/4\"GTAC00R 1\"BLAS10R 63BL9023 3\"-PV-26-9127-GD20S-03 26 HIGH POINT",
+        "bbox": [
+            30.479999542236328,
+            350.9800720214844,
+            1019.2818603515625,
+            412.760009765625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "40-900003-001 N4461 26-KA-901 26 P TI H:145 26 HH: 8.5 26 * 26GT9323",
+        "bbox": [
+            36.119998931884766,
+            356.3800964355469,
+            994.7702026367188,
+            370.5333251953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "CSO PDIT C 9211 L:40 U PI H: 5 PIT 3/4\"GTFC01J",
+        "bbox": [
+            177.239990234375,
+            361.78009033203125,
+            997.6251220703125,
+            372.0733337402344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COOLING MEDIUM 40GT9313 VSD 3RD STAGE HP GAS LIFT COMPRESSOR 9757 * S C 9759 9759",
+        "bbox": [
+            30.599998474121094,
+            367.1800842285156,
+            959.6270751953125,
+            376.5133361816406
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "E SUPPLY TO MOTOR 3/4\"GTAC00R 26-KA-901-M01 P 4\"-WC-26-9128-EC11S-00 E",
+        "bbox": [
+            11.639999389648438,
+            372.2401428222656,
+            1179.1962890625,
+            382.3933410644531
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26",
+        "bbox": [
+            827.1599731445312,
+            377.3800964355469,
+            832.9735107421875,
+            383.11334228515625
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COOLING 2\"-WC-40-9036-AC21-00 CSO N4460 26GT9280 1\"GTGD10J HIGH * * TIT LO 900# HIGH POINT 40CH9316 2\"CHEC51J",
+        "bbox": [
+            30.599998474121094,
+            382.78009033203125,
+            1064.393310546875,
+            410.4800109863281
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "40-900003-001 POINT 9211 FB/ * 316SS EC11S 40GT9318 COOLING MEDIUM",
+        "bbox": [
+            36.84000015258789,
+            389.02008056640625,
+            1149.2095947265625,
+            399.5533142089844
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "2\"GTAC10R 40GT9080 40GT9311 3/4\"GTFC01J RETURN FROM BALANCE",
+        "bbox": [
+            168.95999145507812,
+            394.90008544921875,
+            1162.6776123046875,
+            405.3133239746094
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3/4\"GTAC00R 3\"BLGD60J 26BL9335 N4480 N4476 40GB9174 40BL9175 2\"BLFC61J LINE COOLER",
+        "bbox": [
+            223.67999267578125,
+            401.3800964355469,
+            1135.3355712890625,
+            411.913330078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3\"x4\" 2\" 4\"x3\" RS N4475 RS 2\"GBFC11J",
+        "bbox": [
+            820.7999877929688,
+            406.66009521484375,
+            1049.4718017578125,
+            416.23333740234375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTE 17 64CH9003 64GT9004 N4471 BALANCE LINE N4473 LO 40-900003-001 P",
+        "bbox": [
+            30.719999313354492,
+            411.9400939941406,
+            1163.418212890625,
+            421.9933166503906
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NITROGEN 1\"CHAS00R 1\"GTAS00R 2\"x3\" LO 26-HA-911 OPP 40",
+        "bbox": [
+            30.479999542236328,
+            418.0600891113281,
+            1118.4534912109375,
+            429.33331298828125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "64-900001-001 1\"-GI-64-9002-AS20-00 N4603 10D 5D 2\"GTFC11J 40GT9137 40 XV ZSC P XV",
+        "bbox": [
+            36.84000015258789,
+            423.32012939453125,
+            1136.626220703125,
+            433.8733215332031
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "26 * 26GT9281 BALANCE LINE COOLER NOTE 33 9010 ZSO D S 9010",
+        "bbox": [
+            780.5999755859375,
+            429.1201171875,
+            1139.02685546875,
+            439.7533264160156
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "2\"-WC-40-9014-AC21-00 FE NOTE 13,32 1\"GTGD10J (BY COMPRESSOR 900# LOW POINT",
+        "bbox": [
+            159.239990234375,
+            435.340087890625,
+            1084.74169921875,
+            445.3933410644531
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "N4225 9757 LOW POINT VENDOR) 316SS EC11S 2\"-WC-40-9038-EC11S-00 L",
+        "bbox": [
+            308.5199890136719,
+            441.1000671386719,
+            1094.6463623046875,
+            451.1533203125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COOLING MEDIUM 40GB9023 40GT9310 2\"x3\" NOTE 33 RS L COOLING MEDIUM SUPPLY",
+        "bbox": [
+            33.599998474121094,
+            446.26007080078125,
+            1167.946044921875,
+            456.913330078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "RETURN FROM 2\"GBAC10R 3/4\"GTAC00R N4470 3\"-PV-26-9126-GD20S-03 N4472 TO BALANCE LINE COOLER",
+        "bbox": [
+            33.36000061035156,
+            451.66009521484375,
+            1166.5977783203125,
+            461.35333251953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "F LUBE OIL COOLERS 3\"-WC-40-9015-AC21-00 3\"x2\" 26CB9711 26CB9712 BALANCE LINE 26BL9333 N4474 RS 40-900003-001 F",
+        "bbox": [
+            12.239999771118164,
+            457.66009521484375,
+            1179.803466796875,
+            484.52001953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "40-900003-001 N4213 CSC 3/4\" 3/4\" CSC 3\"BLGD60J 26GT9327 40GT9176",
+        "bbox": [
+            36.119998931884766,
+            465.820068359375,
+            1032.570068359375,
+            477.08001708984375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "40GB9022 40GT9309 2500# GC11S LO 1\"GTGD10J NOTE 33 2\"GTFC11J TO 3RD STAGE HP GAS",
+        "bbox": [
+            216.72000122070312,
+            471.1000671386719,
+            1158.3797607421875,
+            480.0733337402344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "2\"GBAC10R 3/4\"GTAC00R DSS 26-9170 26-9117 LOW POINT 26CB9273 LIFT COMPRESSOR",
+        "bbox": [
+            215.27999877929688,
+            476.9800720214844,
+            1148.692138671875,
+            485.35333251953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3/4\"GTAC00R 40GT9308 NOTE 33 2\"GBGC11J LOW POINT SUCTION SCRUBBER",
+        "bbox": [
+            219.239990234375,
+            483.1000671386719,
+            1152.5897216796875,
+            493.7533264160156
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "2\"-WC-40-9013-AC21-00 N4468 1/2\"-PL-26-9170-GC11S-00 2\"-PL-26-9117-GC11S-00 26-000004-001",
+        "bbox": [
+            159.239990234375,
+            488.14007568359375,
+            1146.562744140625,
+            498.0733337402344
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "N4224 SEAL GAS FILTER DRAIN 1/2\"x2\"",
+        "bbox": [
+            308.5199890136719,
+            493.78009033203125,
+            828.25390625,
+            502.1533203125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "COOLING MEDIUM 40BL9021 2500# DSS GS20S",
+        "bbox": [
+            30.599998474121094,
+            500.4501037597656,
+            761.3107299804688,
+            511.0333251953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SUPPLY TO LUBE 2\"BLAC00R 40GT9307 26BL9754 43-9994 43-9032",
+        "bbox": [
+            30.719999313354492,
+            507.9400634765625,
+            860.7549438476562,
+            517.393310546875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "OIL COOLERS 3\"x2\" 40BL9020 3/4\"GTAC00R DRIP PAN 1\"x2\" 2\"-VF-43-9032-GS20S-00 TO LP FLARE",
+        "bbox": [
+            30.599998474121094,
+            514.6600952148438,
+            1133.9012451171875,
+            524.9533081054688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3\"-WC-40-9012-AC21-00 2\"BLAC00R N4212 NOTE 9 N4465 1/2\"-PL-43-9994-GS20S-00 43-900002-001",
+        "bbox": [
+            92.27999877929688,
+            519.7000732421875,
+            1146.562744140625,
+            528.6732788085938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "40-900003-001 N4207 N4230 N4227 N4208 N4223 N4222 N4203 N4209 N4604 SEAL GAS FILTER VENT 1/2\"x1\"",
+        "bbox": [
+            36.84000015258789,
+            525.820068359375,
+            852.1339111328125,
+            535.63330078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "EL (TOP + 47.4 DECK) M",
+        "bbox": [
+            732.3599853515625,
+            532.1800537109375,
+            759.375,
+            542.4733276367188
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "TAG NUMBER 26-KA-901 2500# 1\"GTGS10J 43GT9985",
+        "bbox": [
+            27.239999771118164,
+            537.340087890625,
+            860.9473266601562,
+            547.63330078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "G PROVISION PROVISION LUBE OIL LUBE OIL DSS 1\"x3/4\" G",
+        "bbox": [
+            11.75999927520752,
+            542.4611206054688,
+            1180.4638671875,
+            560.5999755859375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SERVICE 3RD STAGE HP GAS LIFT COMPRESSOR FOR OIL FOR OIL RESERVOIR RESERVOIR GC11S 26-9053 57-9015 CLOSED DRAIN",
+        "bbox": [
+            27.0,
+            548.860107421875,
+            1139.457275390625,
+            558.5532836914062
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "DUTY kW 776 NOTE 28 3\"x2\" CONDITIONER CONDITIONER 3\"x2\" DRAIN DRAIN 3\"x2\" 3\"x2\" 1\"-DC-26-9053-GC11S-00 COMP. CASING DRAIN 1\"-DC-57-9015-GC11S-00",
+        "bbox": [
+            26.760000228881836,
+            555.2200927734375,
+            1084.9317626953125,
+            568.6400146484375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "-RETURN -INLET NOTE 5 NOTE 5 57-900001-002",
+        "bbox": [
+            351.0,
+            560.860107421875,
+            1146.562744140625,
+            567.7932739257812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "FLOW RATE kg/h 19057 NOTE 29 1\"GBGC11J 26GB9178 NOTE 9",
+        "bbox": [
+            26.760000228881836,
+            566.6201171875,
+            855.8515014648438,
+            577.0332641601562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION OP. PRESS. (MAX) Barg 229 / 108.5",
+        "bbox": [
+            26.760000228881836,
+            577.1800537109375,
+            180.01873779296875,
+            582.9132690429688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION OP. TEMP. \u00b0C 122 - 135 / 50 1\"GTGC11J 26GT9177",
+        "bbox": [
+            26.760000228881836,
+            582.7000732421875,
+            800.171630859375,
+            593.353271484375
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3\"-DO-56-9009-AC21-00 HAZ. OPEN DRAIN",
+        "bbox": [
+            1027.3199462890625,
+            590.3800659179688,
+            1146.6988525390625,
+            600.0733032226562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION DESIGN PRESS. (MAX) Barg FV / 286 / FV / 286 NOTE 22 56-900001-006",
+        "bbox": [
+            26.760000228881836,
+            595.9000854492188,
+            1146.562744140625,
+            604.393310546875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "DISCHARGE / SUCTION DESIGN TEMP. \u00b0C -46 / 160 / -46 / 160",
+        "bbox": [
+            26.760000228881836,
+            605.3800659179688,
+            201.59251403808594,
+            611.11328125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "QUANTITY 1x100% 56-900001-006",
+        "bbox": [
+            27.0,
+            619.06005859375,
+            1146.562744140625,
+            629.2332763671875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "H HAZ. OPEN DRAIN H",
+        "bbox": [
+            11.75999927520752,
+            626.8211669921875,
+            1180.399658203125,
+            636.7932739257812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "CENTRIFUGAL 56-900001-006",
+        "bbox": [
+            153.59999084472656,
+            638.7401123046875,
+            1146.562744140625,
+            645.1932983398438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "NOTES: 16. PRIMARY SEAL GAS IS TAKEN DOWNSTREAM LAST COMPRESSING STAGE (8TH STAGE). SKID INTERNAL 35. PROVISION FOR FUTURE HOT GAS BYPASS LINE. HOLDS: WORK PACKS:",
+        "bbox": [
+            21.119998931884766,
+            670.4801025390625,
+            854.5230712890625,
+            681.6932983398438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "1. 26-PDI-9054 HH INITIATE PRESSURIZED COMPRESSOR STOP. DESIGN. 36. THIS P&ID CONTAINS DCN-KP-0839-2/0970-1/1261-1. 1-23. DELETED. WP-037 CONSTRUCTION OF NEW PROCESS MODULE R510.",
+        "bbox": [
+            23.399999618530273,
+            680.3120727539062,
+            945.1751098632812,
+            689.7133178710938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "2. LUBE OIL RESERVOIR VENT. OIL MIST SEPRATOR INSTALLED OFF-SKID. 17. SECONDARY SEAL GAS AND SEPARATION GAS. DELETED.",
+        "bbox": [
+            23.639999389648438,
+            685.592041015625,
+            825.85009765625,
+            695.7133178710938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "3. ATMOSPHERIC VENT . 18. ANTI-SURGE CONTROL (ASC) AND PRESSURE CONTROL (PIC3-GL) BY UCP. COMPRESSOR DISCHARGE",
+        "bbox": [
+            23.639999389648438,
+            691.112060546875,
+            489.3092956542969,
+            700.0332641601562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "4. HIGH POINT VENT AND LOW POINT DRAIN TO BE FINALIZED BY PIPING AS PER PIPING PRESSURE IS CONTROLLED WITH VSD. * VENDOR SCOPE OF SUPPLY.",
+        "bbox": [
+            23.760000228881836,
+            696.39208984375,
+            872.54150390625,
+            706.0332641601562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "LAYOUT. 19. SUCTION STRAINER (COMMISSIONING PHASE ONLY) WITH STRAIGHT PIPE RUNS MIN. 5xD",
+        "bbox": [
+            34.31999969482422,
+            701.912109375,
+            467.18359375,
+            712.1532592773438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "I UPSTREAM AND 2xD DOWNSTREAM TO AVOID DAMAGE DUE TO TURBULENCE. HIGH ALARM AT 40 I",
+        "bbox": [
+            13.199999809265137,
+            707.1920776367188,
+            1178.8623046875,
+            719.3262939453125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "5. OIL CHANGE BY USING TEMPORARY ARRANGEMENT WITH HOSES. % OF DESIGN DP AND COMPRESSOR HIGH-HIGH TRIP AT 50 % OF DESIGN DP RECOMMENDED BY",
+        "bbox": [
+            23.639999389648438,
+            712.4720458984375,
+            482.3533935546875,
+            718.2733154296875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "6. DELETED. COMPRESSOR VENDOR.",
+        "bbox": [
+            23.639999389648438,
+            717.7520751953125,
+            320.6180725097656,
+            724.393310546875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "7. DELETED. 20. INSULATION THICKNESS TO BE TAKEN INTO CONSIDERATION ON TW SELECTION.",
+        "bbox": [
+            23.639999389648438,
+            723.0321044921875,
+            446.1905212402344,
+            730.393310546875
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "9. MANUAL DRAIN PRIOR TO EACH START-UP. PUSH BUTTON WITH PERMISSIVE FOR 22. DESIGN PRESSURE IN EXTERNAL SYSTEM DOWNSTREAM COMPRESSOR 257 BARG.",
+        "bbox": [
+            23.760000228881836,
+            733.592041015625,
+            449.8561096191406,
+            742.63330078125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "25. MAX BACK-PRESSURE 1.5 BARG.",
+        "bbox": [
+            253.0800018310547,
+            749.4320678710938,
+            338.1871643066406,
+            754.9359741210938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "(0D204-CIT-P-XB-ER252A-000001-002). VSD AND MCC NOT IN COMPRESSOR VENDOR 28. POWER AT COMPRESSOR COUPLING FOR CASE 7B.",
+        "bbox": [
+            34.439998626708984,
+            765.2720947265625,
+            380.1065979003906,
+            773.7133178710938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "SCOPE. 29. CASE 8A. CORRESPONDING VOL.FLOW 10 MMSCFD / 0.28 MSm3 /d.",
+        "bbox": [
+            34.68000030517578,
+            770.9120483398438,
+            419.53460693359375,
+            779.8333129882812
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "12. DELETED. 30. SAFETY CRITICAL HEAT TRACING - HYDRATE MITIGATION (25\u00b0C)",
+        "bbox": [
+            23.399999618530273,
+            776.4320678710938,
+            408.6312255859375,
+            785.9533081054688
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "13. UPSTREAM STRAIGHT RUN MIN. 10xD. DOWNSTREAM STRAIGHT RUN MIN. 5xD. 31. LL SET POINT IS OVERRIDEN AT START-UP.",
+        "bbox": [
+            23.399999618530273,
+            781.7120971679688,
+            360.70526123046875,
+            792.0733032226562
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "J 32. DIFFERENTIAL PRESSURE BASED ORIFICE TYPE VOLUME FLOW METER. BALANCE LINE TEMPERATURE J",
+        "bbox": [
+            13.319999694824219,
+            786.9920654296875,
+            1179.4000244140625,
+            797.92626953125
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "14. VENT ROUTED TO SAFE LOCATION. 26-TIT-9211,SUCTION PRESSURE 26-PIT-9055 AND PDIT OVER ORIFICE (REF. VENDOR P&ID: 26-PDIT-9757)",
+        "bbox": [
+            23.399999618530273,
+            792.4600830078125,
+            505.0792236328125,
+            798.1932983398438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "15. DELETED. ARE USED FOR BALANCE LINE COOLER PROCESS GAS FLOW CALCULATION.",
+        "bbox": [
+            23.399999618530273,
+            797.7920532226562,
+            433.3537292480469,
+            804.1932983398438
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "33. CHEMICAL CLEANING (CIP); BLEED/DRAIN CONNECTION.",
+        "bbox": [
+            253.0800018310547,
+            803.4320678710938,
+            393.3853454589844,
+            808.9359741210938
+        ],
+        "confidence": 1.0
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "34. THIS P&ID CONTAINS DCN-KP-0273-8/0389-1/332-1/0530-1/0618-1. -",
+        "bbox": [
+            253.0800018310547,
+            809.0720825195312,
+            965.0594482421875,
+            819.115966796875
+        ],
+        "confidence": 1.0
+    }
+]

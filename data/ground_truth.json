@@ -1,0 +1,18 @@
+[
+    {
+        "type": "modified",
+        "page": 1,
+        "old_text": "ANTI SURGE",
+        "new_text": "ANTI SURGE CONTROL"
+    },
+    {
+        "type": "added",
+        "page": 1,
+        "text": "26-FV-9038"
+    },
+    {
+        "type": "removed",
+        "page": 1,
+        "text": "INSTRUMENT AIR"
+    }
+]
