@@ -1,14 +1,20 @@
 # 📄 Document Delta & Grounded Chat
 
-An end-to-end AI-powered system for comparing engineering document revisions, detecting document changes, generating structured delta reports, and answering user questions using grounded document context.
+An end-to-end AI-powered system for comparing engineering document revisions, detecting meaningful document changes, generating structured delta reports, and answering user questions using grounded document context.
+
+---
+
+# Project Objective
+
+The objective of this project is to automate the comparison of engineering document revisions by converting documents into a canonical representation, detecting Added, Removed, and Modified content, generating structured reports, and enabling grounded question answering over processed documents.
 
 ---
 
 # Overview
 
-This project was developed as part of an Applied AI Engineer assignment.
+This project was developed as part of an Applied AI Engineer technical assignment.
 
-The system compares two engineering document revisions, converts them into a canonical document representation, detects document changes, generates Markdown and JSON reports, and provides a grounded chat interface for querying document content.
+The application compares two engineering document revisions, extracts document content into a common canonical format, identifies differences between revisions, generates Markdown and JSON reports, and provides a grounded chat interface for querying document content.
 
 The architecture is modular, allowing additional document formats and LLM providers to be integrated with minimal changes.
 
@@ -28,14 +34,13 @@ The architecture is modular, allowing additional document formats and LLM provid
 - ✅ Structured logging
 - ✅ Execution tracing
 - ✅ Evaluation framework
-- ✅ Extensible project architecture
 
 ---
 
 # Project Structure
 
 ```text
-delta-chat/
+document-delta-grounded-chat/
 │
 ├── data/
 │   ├── outputs/
@@ -74,29 +79,43 @@ delta-chat/
 # System Architecture
 
 ```text
-                    Engineering PDFs
-                           │
-                           ▼
-                  PDF Ingestion Adapter
-                           │
-                           ▼
-              Canonical Document Model
-                           │
-                           ▼
-                 Delta Alignment Engine
-                           │
-                           ▼
-                  Delta Detection Engine
-                           │
-                           ▼
-              Markdown / JSON Report
-                           │
-                           ▼
-                 Grounded Chat Interface
-                           │
-                           ▼
-          Logging • Tracing • Evaluation
+Engineering PDFs
+        │
+        ▼
+PDF Ingestion Adapter
+        │
+        ▼
+Canonical Document Model
+        │
+        ▼
+Delta Alignment Engine
+        │
+        ▼
+Delta Detection Engine
+        │
+        ▼
+Markdown / JSON Reports
+        │
+        ▼
+Grounded Chat
+        │
+        ▼
+Logging • Tracing • Evaluation
 ```
+
+---
+
+# Workflow
+
+1. Load engineering PDF revisions.
+2. Extract document content.
+3. Convert documents into a canonical representation.
+4. Group extracted text into meaningful elements.
+5. Align document elements.
+6. Detect Added, Removed and Modified content.
+7. Generate Markdown and JSON reports.
+8. Build a searchable document index.
+9. Answer user questions using grounded retrieval.
 
 ---
 
@@ -118,9 +137,9 @@ delta-chat/
 Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY>
+git clone https://github.com/mohsiniqubal/document-delta-grounded-chat.git
 
-cd delta-chat
+cd document-delta-grounded-chat
 ```
 
 Install dependencies
@@ -133,8 +152,6 @@ pip install -r requirements.txt
 
 # Running the Application
 
-Execute:
-
 ```bash
 python main.py
 ```
@@ -142,10 +159,10 @@ python main.py
 The application will:
 
 - Load engineering PDFs
-- Convert them into canonical documents
+- Build canonical documents
 - Detect document differences
-- Generate Markdown and JSON reports
-- Start the grounded chat interface
+- Generate reports
+- Launch the grounded chat interface
 
 ---
 
@@ -193,7 +210,7 @@ logs/app.log
 
 # Grounded Chat
 
-Example questions
+Example queries:
 
 ```text
 compressor
@@ -209,7 +226,7 @@ nitrogen
 control valve
 ```
 
-The system searches indexed document content and generates a grounded response using the retrieved context.
+The chat searches indexed document content and returns responses based on the retrieved context.
 
 ---
 
@@ -217,23 +234,23 @@ The system searches indexed document content and generates a grounded response u
 
 The project uses a swappable `LLMClient` interface.
 
-If an `OPENAI_API_KEY` is available in a local `.env` file, the application can connect to the OpenAI API.
+If an `OPENAI_API_KEY` is provided in a local `.env` file, the application can use the OpenAI API.
 
-If no API key is configured, the application automatically falls back to a context-based response, allowing the project to run without external credentials.
+If no API key is configured, the application falls back to a context-based response, allowing the project to run without external credentials.
 
 ---
 
 # Evaluation
 
-The evaluation module compares predicted document changes against a ground-truth dataset.
+The evaluation framework compares predicted document changes against a ground-truth dataset.
 
-Current metrics include:
+Metrics supported:
 
 - Precision
 - Recall
 - F1 Score
 
-Meaningful metric values require a manually curated ground-truth dataset. The included sample dataset demonstrates the evaluation workflow and can be extended for more comprehensive benchmarking.
+Meaningful benchmark values require a manually curated ground-truth dataset.
 
 ---
 
@@ -246,7 +263,7 @@ The application records:
 - Execution timings
 - Delta generation events
 
-Log file:
+Logs are stored in:
 
 ```text
 logs/app.log
@@ -256,11 +273,11 @@ logs/app.log
 
 # Design Decisions
 
-- Canonical representation separates document parsing from downstream processing.
-- Adapter-based ingestion supports future document formats.
-- Delta detection is independent from document ingestion.
-- The PDF parser groups nearby words into line-level elements to improve delta quality.
-- Chat uses retrieval before response generation.
+- Canonical representation separates ingestion from downstream processing.
+- Adapter-based architecture simplifies support for additional document formats.
+- Delta detection is independent of document parsing.
+- The PDF parser groups nearby words into line-level elements to improve comparison quality.
+- Chat retrieves relevant document content before generating responses.
 - LLM integration is isolated behind a common interface.
 
 ---
@@ -268,22 +285,22 @@ logs/app.log
 # Current Limitations
 
 - Native PDF support is implemented.
-- Scanned PDF OCR support is basic.
+- Basic OCR support for scanned PDFs.
 - DWG ingestion is an extension point and is not fully implemented.
-- Delta detection relies on text extraction and spatial heuristics.
-- Engineering drawings with fragmented text or significant layout changes may still produce false positives.
+- Delta detection relies primarily on text extraction and spatial heuristics.
+- Engineering drawings with fragmented annotations may still produce false positives.
 - The evaluation dataset is currently limited.
 
 ---
 
 # Future Improvements
 
-- Enhanced OCR support for scanned PDFs
+- Enhanced OCR support
 - DWG parser integration
 - Layout-aware alignment
 - Semantic similarity matching
 - Vector database retrieval
-- Cloud-hosted or local LLM integration
+- Cloud-hosted and local LLM integration
 - Visual document comparison
 - Expanded evaluation datasets
 - Web-based user interface
@@ -316,31 +333,7 @@ OPENAI_API_KEY=your_api_key_here
 
 Do **not** commit the `.env` file.
 
-A sample configuration is included in `.env.example`.
-
----
-
-# Screenshots
-
-You can add screenshots here after running the application.
-
-Suggested images:
-
-- Application output
-- Delta report
-- Grounded chat
-
-Example:
-
-```text
-assets/
-
-main_output.png
-
-delta_report.png
-
-grounded_chat.png
-```
+A sample configuration is provided in `.env.example`.
 
 ---
 
@@ -362,4 +355,4 @@ This project was developed for educational and assessment purposes.
 
 # Acknowledgements
 
-This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, and evaluation.
+This project was implemented as part of an Applied AI Engineer technical assignment and demonstrates a modular approach to engineering document comparison, grounded retrieval, evaluation, and extensible system design.
